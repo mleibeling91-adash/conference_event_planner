@@ -1,7 +1,7 @@
 import { createSlice } from "@reduxjs/toolkit";
 import ProjectorImg from './assets/Projector.jpg';
 import SpeakersImg from './assets/Speakers.jpg';
-import MicrophoneImg from './assets/ Microphone.jpg';
+import MicrophoneImg from './assets/Microphone.jpg';
 import WhiteboardImg from './assets/Whiteboard.png';
 import SignsImg from './assets/Signs.jpg'; 
 
@@ -51,7 +51,7 @@ export const avSlice = createSlice({
     decrementAvQuantity: (state, action) => {
         const item = state[action.payload];
         if (item && item.quantity > 0) {
-            item.quantity--
+            item.quantity--;
         }
     },
   },
